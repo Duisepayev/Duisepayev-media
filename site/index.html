@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ИИ для бизнеса — готовые файлы</title>
+<meta name="claude:search" content="Светлый лендинг-воронка: библиотека готовых ИИ-файлов и промптов для владельцев сервисного бизнеса. Посетитель выбирает материал по задаче и получает его в Telegram. Белый фон, чёрный текст, оранжево-красный акцент, макет чата с ИИ-администратором на первом экране.">
+<meta name="description" content="Готовые промпты и инструкции: как владельцу салона, SPA или студии внедрить ИИ в продажи, запись и контент. Бесплатно — в Telegram.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111216);--soft:light-dark(#f4f2ef,#1b1c21);--ink:light-dark(#0d0e13,#f3f1ee);--mut:light-dark(#5b5d66,#a3a5ad);--line:light-dark(#e7e4df,#2a2b31);--acc:#ff5c39;--accs:light-dark(#fff0eb,#3a1d16);--wa:light-dark(#e7f7ee,#173226)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;line-height:1.08;margin:0;letter-spacing:-.02em}
+h1{font-size:clamp(34px,5.4vw,56px);font-weight:800}
+h2{font-size:clamp(28px,3.6vw,42px);font-weight:800}
+h3{font-size:19px;font-weight:700}
+a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font:600 16px Inter,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.pri{background:var(--acc);color:#fff}.pri:hover{filter:brightness(.95)}
+.sec{background:var(--soft);color:var(--ink)}
+.btn:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:20px;height:68px}
+.logo{font:800 20px Manrope,sans-serif;text-decoration:none}.logo b{color:var(--acc)}
+nav{display:flex;gap:22px;margin-left:auto}nav a{text-decoration:none;color:var(--mut);font-weight:500}nav a:hover{color:var(--ink)}
+header .btn{min-height:42px;padding:0 18px}
+@media(max-width:820px){nav{display:none}header .btn{margin-left:auto}}
+.hero{padding:56px 0 72px}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:48px;align-items:center}
+.hero p.lead{font-size:19px;color:var(--mut);max-width:34em;margin:20px 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.note{font-size:14px;color:var(--mut);margin-top:16px}
+@media(max-width:900px){.hero .w{grid-template-columns:minmax(0,1fr)}}
+.phone{background:var(--soft);border-radius:32px;padding:18px;position:relative}
+.chat{background:var(--bg);border-radius:22px;padding:16px;display:flex;flex-direction:column;gap:10px;min-height:440px;box-shadow:0 30px 60px -30px rgba(13,14,19,.25)}
+.chead{display:flex;align-items:center;gap:10px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.av{width:38px;height:38px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;font:800 15px Manrope}
+.chead small{display:block;color:#1fa855;font-size:13px}
+.m{max-width:82%;padding:10px 14px;border-radius:16px;font-size:15px;line-height:1.4;opacity:0;transform:translateY(6px);animation:in .4s forwards}
+.m.c{align-self:flex-end;background:var(--wa);border-bottom-right-radius:4px}
+.m.a{align-self:flex-start;background:var(--soft);border-bottom-left-radius:4px}
+.m.a i{display:block;font-style:normal;font-size:12px;color:var(--acc);font-weight:600;margin-bottom:2px}
+.slots{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.slots span{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:3px 9px;font-size:13px}
+.tag{position:absolute;right:-8px;bottom:-22px;background:var(--ink);color:var(--bg);padding:12px 16px;border-radius:16px;font-size:14px;max-width:210px;opacity:0;animation:in .4s 3.4s forwards}
+.tag b{color:var(--acc)}
+@keyframes in{to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.m,.tag{animation:none;opacity:1;transform:none}}
+section{padding:80px 0}
+.band{background:var(--soft)}
+.sub{color:var(--mut);font-size:18px;max-width:40em;margin:14px 0 0}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px}
+.step{background:var(--bg);border-radius:24px;padding:28px}
+.step .n{width:44px;height:44px;border-radius:14px;background:var(--accs);color:var(--acc);display:grid;place-items:center;font:800 20px Manrope;margin-bottom:18px}
+.step p{color:var(--mut);margin:8px 0 0}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
+.lib-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.filters button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px Inter;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.search{min-height:46px;width:min(320px,100%);padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:16px Inter}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px;margin-top:28px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:24px;padding:24px;background:var(--bg);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 18px 40px -24px rgba(13,14,19,.3)}
+.card .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.ico{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--accs)}
+.ico svg{width:26px;height:26px;stroke:var(--acc);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pill{font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px}
+.free{background:#e3f6ea;color:#16793f}.soon{background:var(--soft);color:var(--mut)}
+.cat{font-size:13px;color:var(--acc);font-weight:600;margin-bottom:6px}
+.card p{color:var(--mut);margin:8px 0 18px;flex:1}
+.card .gain{font-size:14px;border-top:1px solid var(--line);padding-top:14px;margin-bottom:16px}
+.card .btn{justify-content:center}
+.empty{color:var(--mut);padding:30px 0}
+.small{font-size:13px;color:var(--mut);margin-top:16px}
+.about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:center}
+.portrait{aspect-ratio:4/5;max-height:460px;margin-inline:auto;width:100%;border-radius:28px;background:linear-gradient(160deg,var(--accs),var(--soft));display:grid;place-items:center;color:var(--mut);font-size:14px;text-align:center;padding:20px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+.fact{border-left:3px solid var(--acc);padding:4px 0 4px 16px}
+.fact b{display:block;font:800 28px Manrope}
+.fact span{color:var(--mut);font-size:15px}
+@media(max-width:820px){.about{grid-template-columns:minmax(0,1fr)}.portrait{max-width:340px}}
+.club{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:40px}
+.plan{border-radius:28px;padding:32px;background:var(--bg);border:1px solid var(--line)}
+.plan.dark{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.plan ul{padding:0;list-style:none;margin:20px 0 28px}
+.plan li{padding:8px 0 8px 30px;position:relative}
+.plan li::before{content:"";position:absolute;left:0;top:13px;width:16px;height:9px;border-left:2.5px solid var(--acc);border-bottom:2.5px solid var(--acc);transform:rotate(-45deg)}
+.plan .price{font:800 34px Manrope;margin-top:14px}
+.plan .price small{font:500 15px Inter;color:var(--mut)}
+.plan.dark .price small{color:#a3a5ad}
+@media(max-width:760px){.club{grid-template-columns:minmax(0,1fr)}}
+.onswer{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;background:var(--acc);color:#fff;border-radius:28px;padding:36px}
+.onswer p{margin:8px 0 0;opacity:.9;max-width:36em}
+.onswer .btn{background:#fff;color:#0d0e13}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{font:700 18px Manrope;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--acc);font-size:24px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--mut);margin:12px 0 0;max-width:46em}
+.faq{max-width:860px;margin-top:28px}
+.final{text-align:center}
+.final .cta{justify-content:center;margin-top:28px}
+footer{border-top:1px solid var(--line);padding:32px 0;color:var(--mut);font-size:14px}
+footer .w{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
+dialog{border:0;border-radius:28px;padding:0;max-width:640px;width:calc(100% - 32px);background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgba(13,14,19,.5)}
+.dlg{padding:32px}
+.dlg ol{padding-left:20px;color:var(--mut)}
+.dlg ol li{margin:8px 0}
+.x{float:right;width:44px;height:44px;border-radius:50%;border:0;background:var(--soft);color:var(--ink);font-size:22px;cursor:pointer}
+</style>
+</head>
+<body>
+<header><div class="w">
+  <a class="logo" href="#top">duisepayev<b>.</b>ai</a>
+  <nav><a href="#how">Как это работает</a><a href="#library">Библиотека</a><a href="#about">Обо мне</a><a href="#club">Клуб</a><a href="#faq">Вопросы</a></nav>
+  <a class="btn pri" href="https://t.me/duisepayev_maxat" data-tg>Telegram</a>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="w">
+  <div>
+    <h1>ИИ-сотрудники для вашего бизнеса. Готовые файлы, без программистов</h1>
+    <p class="lead">Промпты и пошаговые инструкции для владельцев салонов, SPA и студий с записью через WhatsApp. Скачали файл, вставили в нейросеть, получили работающий процесс.</p>
+    <div class="cta">
+      <a class="btn pri" href="#library">Выбрать бесплатный файл</a>
+      <a class="btn sec" href="https://t.me/duisepayev_maxat" data-tg>Написать в Telegram</a>
+    </div>
+    <div class="note">Claude, ChatGPT и другие нейросети. Без кода и без пароля: вход через Telegram.</div>
+  </div>
+  <div class="phone" aria-label="Пример: ИИ-администратор отвечает клиенту в WhatsApp">
+    <div class="chat">
+      <div class="chead"><div class="av">ИИ</div><div><b>Администратор студии</b><small>онлайн</small></div></div>
+      <div class="m c" style="animation-delay:.3s">Здравствуйте! Можно на массаж спины завтра вечером?</div>
+      <div class="m a" style="animation-delay:1s"><i>ИИ-администратор</i>Здравствуйте! Завтра свободно:<div class="slots"><span>18:00</span><span>19:30</span><span>20:15</span></div></div>
+      <div class="m c" style="animation-delay:1.8s">19:30 давайте</div>
+      <div class="m a" style="animation-delay:2.5s"><i>ИИ-администратор</i>Записала вас на 19:30. Напомню за 2 часа до визита 🙌</div>
+    </div>
+    <div class="tag">Ответ за секунды, <b>даже ночью</b>. Как это настроить, в файле №2</div>
+  </div>
+</div></div>
+
+<section id="how" class="band"><div class="w">
+  <h2>Три шага от файла до результата</h2>
+  <p class="sub">Каждый материал решает одну задачу бизнеса. Не курс на месяц, а файл на вечер.</p>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><h3>Выберите задачу</h3><p>Продажи в WhatsApp, контент, аналитика записей, найм. Фильтр ниже.</p></div>
+    <div class="step"><div class="n">2</div><h3>Получите файл в Telegram</h3><p>Бот пришлёт промпт или инструкцию за пару секунд. Без регистрации и почты.</p></div>
+    <div class="step"><div class="n">3</div><h3>Вставьте в нейросеть</h3><p>Claude или ChatGPT задаст вопросы о вашем бизнесе и соберёт решение под вас.</p></div>
+  </div>
+</div></section>
+
+<section id="library"><div class="w">
+  <div class="lib-top">
+    <div><h2>Библиотека готовых файлов</h2><p class="sub">Бесплатные открыты всем. Остальные появятся в клубе.</p></div>
+    <input class="search" id="q" type="search" placeholder="Найти: WhatsApp, отзывы, рилсы…" aria-label="Поиск по материалам">
+  </div>
+  <div class="filters" id="f" role="group" aria-label="Фильтр по задаче"></div>
+  <div class="grid" id="g"></div>
+  <p class="small">Список материалов — черновик для обсуждения.</p>
+</div></section>
+
+<section id="about" class="band"><div class="w about">
+  <div class="portrait">Здесь будет фото Максата<br>(светлая студия, белая рубашка)</div>
+  <div>
+    <h2>Максат Дуйсепаев</h2>
+    <p class="sub">Предприниматель. Показываю, как ИИ работает в реальном бизнесе: в записи клиентов, продажах, контенте и аналитике.</p>
+    <div class="facts">
+      <div class="fact"><b>100 тыс.</b><span>подписчиков в Instagram</span></div>
+      <div class="fact"><b>Казахстан</b><span>примеры под местный рынок, цены в тенге</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="club"><div class="w">
+  <h2>Клуб: все файлы и разборы вашего бизнеса</h2>
+  <p class="sub">Запускаем после первых бесплатных материалов. Встаньте в лист ожидания, и мы напишем первыми.</p>
+  <div class="club">
+    <div class="plan">
+      <h3>Бесплатно</h3>
+      <div class="price">0 ₸</div>
+      <ul><li>Бесплатные файлы из библиотеки</li><li>Новые материалы в Telegram-канале</li><li>Разборы ИИ-фишек в рилсах</li></ul>
+      <a class="btn sec" href="#library">Открыть библиотеку</a>
+    </div>
+    <div class="plan dark">
+      <h3>Клуб</h3>
+      <div class="price">Скоро <small>цена после запуска</small></div>
+      <ul><li>Все файлы и новые каждую неделю</li><li>Эфиры: внедряем вместе в прямом эфире</li><li>Разбор вашего бизнеса: где ИИ сэкономит время</li><li>Оплата картой любой страны</li></ul>
+      <a class="btn pri" href="https://t.me/duisepayev_maxat" data-tg>Встать в лист ожидания</a>
+    </div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="w">
+  <div class="onswer">
+    <div><h2 style="font-size:clamp(24px,3vw,34px)">Не хотите настраивать сами?</h2><p>onswer.ai — ИИ-отдел продаж, который отвечает клиентам в WhatsApp и записывает их 24/7.</p></div>
+    <a class="btn" href="https://onswer.ai">Узнать про onswer.ai</a>
+  </div>
+</div></section>
+
+<section id="faq" class="band"><div class="w">
+  <h2>Вопросы</h2>
+  <div class="faq" id="faqs"></div>
+</div></section>
+
+<section class="final"><div class="w">
+  <h2>Начните с одного файла сегодня</h2>
+  <p class="sub" style="margin-inline:auto">Самый быстрый результат — ИИ-администратор для WhatsApp. Настройка займёт один вечер.</p>
+  <div class="cta"><a class="btn pri" href="#library">Выбрать файл</a><a class="btn sec" href="https://t.me/duisepayev_maxat" data-tg>Задать вопрос</a></div>
+</div></section>
+</main>
+
+<footer><div class="w"><span>© 2026 Максат Дуйсепаев</span><span>Политика конфиденциальности · Публичная оферта</span><a href="https://t.me/duisepayev_maxat">t.me/duisepayev_maxat</a></div></footer>
+
+<dialog id="d"><div class="dlg" id="dc"></div></dialog>
+
+<script>
+{
+const TG='https://t.me/duisepayev_maxat';
+const IC={
+ chat:'<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/>',
+ stack:'<path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/>',
+ film:'<rect x="3" y="4" width="18" height="16" rx="3"/><path d="M10 9l5 3-5 3V9Z"/>',
+ chart:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+ star:'<path d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8 6.6 19.7l1.1-6.1L3.2 9.4l6.1-.8L12 3Z"/>',
+ car:'<path d="M5 16h14l-1.5-6.5A2 2 0 0 0 15.6 8H8.4a2 2 0 0 0-1.9 1.5L5 16Z"/><circle cx="8" cy="17" r="2"/><circle cx="16" cy="17" r="2"/>',
+ user:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',
+ msg:'<path d="M4 5h16v11H8l-4 4V5Z"/><path d="M8 10h8"/>'
+};
+const M=[
+ {id:'ai-stack',cat:'Старт',ic:'stack',free:1,t:'Карта ИИ для вашего бизнеса',d:'Промпт: нейросеть расспросит о процессах и покажет, где ИИ сэкономит больше всего времени.',g:'На выходе: список из 5–7 задач с порядком внедрения',steps:['Откройте новый чат в Claude или ChatGPT','Вставьте файл и напишите: «Собери карту ИИ для моего бизнеса»','Ответьте на вопросы о записи, продажах и команде']},
+ {id:'wa-admin',cat:'Продажи и WhatsApp',ic:'chat',free:1,t:'ИИ-администратор для записи',d:'Инструкция и промпт: ИИ отвечает на вопросы клиентов, предлагает свободное время и не теряет заявки ночью.',g:'На выходе: готовые ответы под ваш прайс и правила записи',steps:['Подготовьте прайс и правила записи','Вставьте файл в нейросеть, приложите прайс','Проверьте ответы на 10 типичных вопросах клиентов']},
+ {id:'wa-scripts',cat:'Продажи и WhatsApp',ic:'msg',t:'Скрипты ответов на «дорого» и «подумаю»',d:'ИИ пишет ответы на возражения вашим тоном и под ваши услуги.',g:'На выходе: библиотека ответов для администраторов'},
+ {id:'reviews',cat:'Продажи и WhatsApp',ic:'star',t:'Ответы на отзывы в 2ГИС и Google',d:'Промпт, который отвечает на отзывы, в том числе негативные, без шаблонного тона.',g:'На выходе: ответ на любой отзыв за минуту'},
+ {id:'crm',cat:'Аналитика',ic:'chart',t:'ИИ-аналитик записей',d:'Какие вопросы задать выгрузке из CRM, чтобы найти потерянных клиентов и пустые окна.',g:'На выходе: 10 вопросов к данным и разбор ответов'},
+ {id:'reels',cat:'Контент',ic:'film',t:'Сценарий рилса из залетевшего ролика',d:'Берёте чужой успешный ролик, ИИ пересобирает структуру и хук под ваш бизнес.',g:'На выходе: сценарий на 30–60 секунд'},
+ {id:'hire',cat:'Команда',ic:'user',t:'ИИ-отбор мастеров',d:'Вакансия, вопросы для первого отбора и оценка откликов по вашим критериям.',g:'На выходе: короткий список кандидатов'},
+ {id:'car',cat:'Личное',ic:'car',t:'ИИ проверяет авто на Kolesa.kz',d:'Скиньте ссылку на объявление: нейросеть сравнит цену с рынком и найдёт красные флаги.',g:'На выходе: вердикт и сообщение продавцу для торга'}
+];
+const CATS=['Все',...new Set(M.map(m=>m.cat))];
+let cat='Все';
+const f=document.getElementById('f'),g=document.getElementById('g'),q=document.getElementById('q');
+const svg=k=>'<svg viewBox="0 0 24 24">'+IC[k]+'</svg>';
+function drawF(){f.innerHTML=CATS.map(c=>'<button type="button" aria-pressed="'+(c===cat)+'">'+c+'</button>').join('')}
+function draw(){
+ const s=q.value.trim().toLowerCase();
+ const L=M.filter(m=>(cat==='Все'||m.cat===cat)&&(!s||(m.t+m.d+m.cat).toLowerCase().includes(s)));
+ g.innerHTML=L.length?L.map(m=>'<article class="card"><div class="top"><div class="ico">'+svg(m.ic)+'</div><span class="pill '+(m.free?'free">Бесплатно':'soon">В клубе')+'</span></div><div class="cat">'+m.cat+'</div><h3>'+m.t+'</h3><p>'+m.d+'</p><div class="gain">'+m.g+'</div><button class="btn '+(m.free?'pri':'sec')+'" data-id="'+m.id+'">'+(m.free?'Получить бесплатно':'Подробнее')+'</button></article>').join(''):'<div class="empty">Ничего не нашлось. Напишите в Telegram, какой файл нужен.</div>';
+}
+f.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=b.textContent;drawF();draw()});
+q.addEventListener('input',draw);
+const d=document.getElementById('d'),dc=document.getElementById('dc');
+g.addEventListener('click',e=>{
+ const b=e.target.closest('button[data-id]');if(!b)return;
+ const m=M.find(x=>x.id===b.dataset.id);
+ dc.innerHTML='<button class="x" aria-label="Закрыть">×</button><div class="cat">'+m.cat+'</div><h2 style="font-size:30px">'+m.t+'</h2><p class="sub" style="font-size:16px">'+m.d+'</p>'+
+ (m.free?'<h3 style="margin-top:24px">Как пользоваться</h3><ol>'+m.steps.map(s=>'<li>'+s+'</li>').join('')+'</ol><a class="btn pri" style="margin-top:12px" href="'+TG+'?start='+m.id+'">Получить файл в Telegram</a><p class="small">Бот пришлёт файл и будет присылать новые материалы. Отписаться можно в любой момент.</p>'
+ :'<p style="margin-top:20px">Этот файл будет в клубе. Встаньте в лист ожидания, и мы напишем, когда откроем.</p><a class="btn pri" href="'+TG+'">Встать в лист ожидания</a>');
+ d.showModal();
+});
+d.addEventListener('click',e=>{if(e.target===d||e.target.closest('.x'))d.close()});
+const FAQ=[
+ ['Я не разбираюсь в нейросетях. Получится?','Да. Каждый файл рассчитан на человека без технического опыта: вставили в чат, ответили на вопросы.'],
+ ['Какая нейросеть нужна?','Подходят Claude и ChatGPT. Бесплатных версий хватает, чтобы попробовать большинство файлов.'],
+ ['Это подойдёт моему бизнесу?','Материалы сделаны для бизнеса с записью клиентов: салоны, SPA, массаж, студии. Многие подойдут и другим сферам услуг.'],
+ ['Почему бесплатно и где подвох?','Бесплатные файлы — способ познакомиться. Если понравится, позже можно вступить в клуб или подключить onswer.ai.'],
+ ['Как оплатить клуб из Казахстана?','Картой любого банка. Способ оплаты появится при запуске клуба.']
+];
+document.getElementById('faqs').innerHTML=FAQ.map(x=>'<details><summary>'+x[0]+'</summary><p>'+x[1]+'</p></details>').join('');
+drawF();draw();
+}
+</script>
+</body>
+</html>
