@@ -13,7 +13,8 @@ pip install -q --target ~/py faster-whisper >/dev/null 2>&1 &
 wait
 unzip -oqj sfx.zip '*.wav' -d sfx
 for n in 1 2 3 4 5 7; do ffmpeg -loglevel error -y -i b$n.jpg -vf "scale=1200:-2,zoompan=z='1+0.0008*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=150:s=1080x1920:fps=25" -pix_fmt yuv420p ~/stock/c9000$n.mp4; done
-/usr/bin/python3 mk90010.py && ffmpeg -loglevel error -y -loop 1 -i onswer_top.png -vf "zoompan=z='1+0.0006*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=250:s=1080x960:fps=25" -t 8 -pix_fmt yuv420p ~/stock/c90010.mp4
+python3 mk90010.py
+ffmpeg -loglevel error -y -loop 1 -i onswer_top.png -vf "zoompan=z='1+0.0006*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=250:s=1080x960:fps=25" -t 8 -pix_fmt yuv420p ~/stock/c90010.mp4
 ffmpeg -loglevel error -y -i head.mp4 -ac 1 -ar 16000 -f s16le a.raw
 cat > w.py <<'PY'
 import numpy as np, json
