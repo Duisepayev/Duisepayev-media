@@ -1,8 +1,8 @@
-# usage: bash setup.sh "<head mp4 url>" "<sfx.zip url: get_asset 500b4cd1bf7b42a38e952f099d27140e>"
+# usage: bash setup.sh "<head mp4 url>" "<sfx.zip url: get_asset 500b4cd1bf7b42a38e952f099d27140e>" "<music url: get_asset 08bbb02723c24f309346e8489ac3dbea>"
 set -e; mkdir -p ~/s13/sfx ~/cv ~/stock; R=https://raw.githubusercontent.com/Duisepayev/Duisepayev-media/claude/project-thread-mori4v/montazh/13v2
 cd ~/s13; for f in render.py align.py mix.py script13.txt b1.jpg b2.jpg; do curl -sfL -o $f $R/$f & done
 curl -sfL -o head.mp4 "$1" &
-curl -sfL -o music.mp3 https://resource2.heygen.ai/audio/08bbb02723c24f309346e8489ac3dbea/original.mp3 &
+curl -sfL -o music.mp3 "$3" &
 curl -sfL -o sfx.zip "$2" &
 G=https://github.com/google/fonts/raw/main/ofl
 curl -sfL -o ~/cv/Oswald.ttf "$G/oswald/Oswald%5Bwght%5D.ttf" & curl -sfL -o ~/cv/Montserrat.ttf "$G/montserrat/Montserrat%5Bwght%5D.ttf" & curl -sfL -o ~/cv/JBMono.ttf "$G/jetbrainsmono/JetBrainsMono%5Bwght%5D.ttf" &
