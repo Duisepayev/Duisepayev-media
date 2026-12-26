@@ -340,8 +340,8 @@ for i in range(I0,I1):
         k=spring(lt/0.5); z=1.0+0.035*lt/max(0.5,seg[1]-seg[0]); img=zoomcrop(Image.fromarray(hf),z)
         a_=np.array(img); a_[:820]=(a_[:820].astype(np.uint16)*GRAD//256).astype(np.uint8); img=Image.fromarray(a_); d=ImageDraw.Draw(img)
         l1,l2,l3=seg[4]; s_=min(1,0.6+0.4*k)
-        ctext(d,150,l1,fitf(OSW,l1,960,int(110*s_)),WH); ctext(d,290,l2,fitf(OSW,l2,960,int(190*s_)),OR)
-        if l3 and lt>0.4: plate(img,W/2,500,l3,fitf(OSW,l3,800,72),OR,WH,rot=-2,pad=(32,4))
+        ctext(d,150,l1,fitf(OSW,l1,960,int(110*s_)),WH); ctext(d,282,l2,fitf(OSW,l2,960,int(168*s_)),OR)
+        if l3 and lt>0.4: plate(img,W/2,512,l3,fitf(OSW,l3,800,72),OR,WH,rot=-2,pad=(32,4))
         if seg[0]==0:
             k3=spring((lt-0.15)/0.45)
             if k3>0:
