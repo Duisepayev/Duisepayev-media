@@ -1,8 +1,8 @@
 # вырезает «Ни фабрики… из Европы» и «Мужчина хочет… именно это», ускоряет речь на 6%
 import json,subprocess
 W=json.load(open('words0.json')); ix=lambda s,a=0: next(i for i,w in enumerate(W) if i>=a and w[2].lower().startswith(s))
-m=ix('москв'); y=ix('1996',m); z=ix('занимал',y); q=ix('2023',z); S=1.06
-K=[(0,W[m][1]+0.1),(W[y-1][0]-0.08,W[z][1]+0.12),(W[q-1][0]-0.08,None)]; print('keep',K)
+m=ix('москв'); v=lambda i: max(j for j in range(i) if W[j][2].lower()=='в'); y=v(ix('начинает',m)); z=ix('занимал',y); q=v(ix('компани',z)); S=1.06
+K=[(0,W[m][1]+0.1),(W[y][0]-0.08,W[z][1]+0.12),(W[q][0]-0.08,None)]; print('keep',K)
 f='';p=''
 for j,(a,b) in enumerate(K):
     e=f':end={b}' if b else ''
